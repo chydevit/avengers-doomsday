@@ -164,46 +164,14 @@ try {
         }
       }
       await click(".close");
-      // Test state handoff without relying on the viewer's YouTube account.
-      if (width === 1440) {
-        await page.evaluate(() => {
-          window.YT = {
-            PlayerState: { PLAYING: 1, PAUSED: 2, BUFFERING: 3 },
-            Player: class {
-              state = 2;
-              constructor(node, config) {
-                node.dataset.id = config.videoId;
-                window.music = this;
-                queueMicrotask(() => config.events.onReady({ target: this }));
-              }
-              getPlayerState() {
-                return this.state;
-              }
-              playVideo() {
-                this.state = 1;
-              }
-              pauseVideo() {
-                this.state = 2;
-              }
-              destroy() {
-                this.state = -1;
-              }
-            },
-          };
-        });
-        await click(".sound");
-        await el('[data-id="tTbLAlkcwPI"]').waitFor({ state: "attached" });
-        await page.waitForFunction(() => window.music.state === 1);
-        await click(".primary");
-        await page.waitForFunction(() => window.music.state === 2);
-        await click(".close");
-        await page.waitForFunction(() => window.music.state === 1);
-        await page.evaluate(() => window.music.pauseVideo());
-        await click(".primary");
-        await click(".close");
-        assert.equal(await page.evaluate(() => window.music.state), 2);
-        await click('[aria-label="Stop music"]');
-      }
+      // The Sound button plays the local track in the page.
+      await click(".sound");
+      await page.waitForFunction(() =>
+        document.querySelector(".sound")?.getAttribute("aria-pressed") === "true");
+      await click(".sound");
+      await page.waitForFunction(() =>
+        document.querySelector(".sound")?.getAttribute("aria-pressed") === "false");
+      assert.equal(await page.locator(".music-panel").count(), 0);
       await click(".install");
       await el(".install-panel").waitFor();
       await click(".install-panel .chip");

@@ -1,5 +1,5 @@
 import { PhotoFrame } from "./PhotoFrame";
-import { Sound } from "./Sound";
+import { Sound, soundtrackUrl } from "./Sound";
 import { useState, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import { motion, MotionConfig } from "framer-motion";
@@ -39,11 +39,9 @@ function Header({
   choose,
   install,
   openFrame,
-  overlayOpen,
 }: {
   install: (() => void) | null;
   openFrame: () => void;
-  overlayOpen: boolean;
   choose: (s: string) => void;
 }) {
   const [menu, setMenu] = useState(false),
@@ -167,7 +165,7 @@ function Header({
         </button>
       </nav>
       <div className="actions flex items-center gap-2">
-        <Sound blocked={overlayOpen || menu} />
+        <Sound />
         {install && (
           <button
             className="round install"
@@ -502,7 +500,6 @@ function App() {
         install={app.installed ? null : () => set({ install: true })}
         choose={choose}
         openFrame={openFrame}
-        overlayOpen={!!panel}
       />
       <main>
         <Hero play={() => set({ video: 0 })} />
@@ -591,7 +588,7 @@ function App() {
           <button onClick={() => set({ wallpaper: 13 })}>4K Wallpapers</button>
           {" · "}
           <a
-            href="https://youtu.be/tTbLAlkcwPI"
+            href={soundtrackUrl}
             target="_blank"
             rel="noreferrer"
           >
