@@ -1,0 +1,202 @@
+{
+  "Robert Downey Jr.": {
+    "id": "doctor-doom",
+    "sizes": [480, 1024, 2560],
+    "author": "PhilipRomano",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg",
+    "art": "https://movies.disney.com/avengers-doomsday",
+    "faceWidth": 66
+  },
+  "Anthony Mackie": {
+    "id": "captain-america",
+    "sizes": [480, 1024, 1329],
+    "author": "Quejaytee",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anthony_Mackie_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03_%28cropped%29.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 66
+  },
+  "Letitia Wright": {
+    "id": "black-panther",
+    "sizes": [480, 1024, 1216],
+    "author": "Duk3L1xon",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Letitia_Wright_at_2025_SXSW_London_%28cropped%29.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 80
+  },
+  "Rebecca Romijn": {
+    "id": "mystique",
+    "sizes": [480, 1024, 2880],
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rebecca_Romijn_by_Gage_Skidmore_2.jpg",
+    "art": "https://movies.disney.com/avengers-doomsday",
+    "faceWidth": 100
+  },
+  "Chris Hemsworth": {
+    "id": "thor",
+    "sizes": [480, 1024, 1600],
+    "author": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 80
+  },
+  "Ebon Moss-Bachrach": {
+    "id": "the-thing",
+    "sizes": [480, 1024, 2533],
+    "author": "Amy Hecht",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ebon_Moss-Bachrach_at_the_2026_New_York_Film_Festival_%282%29_%28cropped2%29.jpg",
+    "art": "https://movies.disney.com/avengers-doomsday",
+    "faceWidth": 80
+  },
+  "Sebastian Stan": {
+    "id": "winter-soldier",
+    "sizes": [480, 1024, 2880],
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sebastian_Stan-64526.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 80
+  },
+  "Tenoch Huerta Mejía": {
+    "id": "namor",
+    "sizes": [480, 889],
+    "author": "Kevin Payravi",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenoch_Huerta_2024.jpg",
+    "art": "https://movies.disney.com/black-panther-wakanda-forever",
+    "faceWidth": 66
+  },
+  "James Marsden": {
+    "id": "cyclops",
+    "sizes": [480, 1024, 1656],
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Marsden_by_Gage_Skidmore.jpg",
+    "art": "https://movies.disney.com/avengers-doomsday",
+    "faceWidth": 66
+  },
+  "Paul Rudd": {
+    "id": "ant-man",
+    "sizes": [480, 1024, 2560],
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg",
+    "art": "https://movies.disney.com/ant-man-and-the-wasp-quantumania",
+    "faceWidth": 100
+  },
+  "Simu Liu": {
+    "id": "shang-chi",
+    "sizes": [480, 1024, 2820],
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Simu_Liu_by_Gage_Skidmore_2.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 100
+  },
+  "Channing Tatum": {
+    "id": "gambit",
+    "sizes": [480, 1024, 2536],
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Channing_Tatum_at_the_2026_Berlin_International_Film_Festival-69843.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 66
+  },
+  "Vanessa Kirby": {
+    "id": "invisible-woman",
+    "sizes": [480, 1024, 1826],
+    "author": "Jay Dixit",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vanessa_Kirby_at_the_2024_Toronto_International_Film_Festival_08_%28Cropped%29.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 80
+  },
+  "Pedro Pascal": {
+    "id": "mister-fantastic",
+    "sizes": [480, 1024, 2560],
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 100
+  },
+  "Florence Pugh": {
+    "id": "yelena-belova",
+    "sizes": [480, 750],
+    "author": "Marlene Landu",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 80
+  },
+  "Chris Evans": {
+    "id": "steve-rogers",
+    "sizes": [480, 1024, 1108],
+    "author": "Sara Komatsu",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chris_Evans_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg",
+    "art": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "faceWidth": 66
+  },
+  "Kathryn Newton": {
+    "id": "cassie-lang",
+    "sizes": [480, 603],
+    "author": "4DX",
+    "license": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kathryn_Newton_4DX_2023.jpg",
+    "art": "https://movies.disney.com/ant-man-and-the-wasp-quantumania",
+    "faceWidth": 80
+  },
+  "Joseph Quinn": {
+    "id": "human-torch",
+    "sizes": [480, 1024, 2880],
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Joseph_Quinn_by_Gage_Skidmore.jpg",
+    "art": "https://movies.disney.com/the-fantastic-four-first-steps",
+    "faceWidth": 80
+  },
+  "David Harbour": {
+    "id": "red-guardian",
+    "sizes": [466],
+    "author": "PelucheEn ElEstuche",
+    "license": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Harbour_2025.jpg",
+    "art": "https://movies.disney.com/thunderbolts",
+    "faceWidth": 66
+  },
+  "Winston Duke": {
+    "id": "mbaku",
+    "sizes": [480, 1024, 1821],
+    "author": "Zach Catanzareti Photo",
+    "license": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Winston_duke_%2849562238976%29.jpg",
+    "art": "https://movies.disney.com/black-panther-wakanda-forever",
+    "faceWidth": 66
+  }
+}

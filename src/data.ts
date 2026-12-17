@@ -1,0 +1,201 @@
+import photos from "./photos.json";
+export const sources = {
+  "Disney Movies": "https://movies.disney.com/avengers-doomsday",
+  "Marvel Japan": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+  "Disney D23":
+    "https://d23.com/what-to-know-before-avengers-doomsday-premieres/",
+  "Disney+ cast guide":
+    "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+  "Disney+ movie guide":
+    "https://www.disneyplus.com/explore/articles/avengers-doomsday",
+  "Marvel on YouTube": "https://www.youtube.com/@Marvel",
+};
+export const teams = [
+  "Avengers",
+  "Fantastic Four",
+  "X-Men",
+  "New Avengers",
+  "Wakanda",
+  "Talokan",
+  "Doctor Doom",
+];
+export const videos = [
+  ["Wb8Tq_HD4E8", "Final Trailer", "3:15"],
+  ["irVNGjRFZGk", "Official Trailer", "2:26"],
+  ["iUmHyeNfcXo", "Promotional Video", "1:00"],
+];
+export const gallery = [
+  "Final poster",
+  "Stained glass poster",
+  "Doctor Doom poster",
+  "Cloaked Doom poster",
+  "Teaser poster",
+  "Peggy Carter",
+  "Latverian Witches",
+  "Victor von Doom",
+  "Sam Wilson",
+  "Shuri",
+  "Thor",
+  "Doctor Doom",
+  "The gathering",
+  "Gambit and Shang-Chi",
+  "Meeting in Wakanda",
+  "Mystique",
+  "Scott and Cassie Lang",
+  "Cyclops",
+  "Doom in battle",
+  "Steve Rogers and Thor",
+  "Production announcement",
+].map((title, i) => ({ title, img: i === 0 ? 4 : i + 6 }));
+function character(
+  name: string,
+  actor: keyof typeof photos,
+  t: number,
+  abilities: string,
+  bio: string,
+) {
+  return { name, actor, team: teams[t], photo: photos[actor], abilities, bio };
+}
+export const people = [
+  character(
+    "Doctor Doom",
+    "Robert Downey Jr.",
+    6,
+    "Sorcery, advanced armor, invention",
+    "Victor von Doom is a scientist and sorcerer from Latveria. Behind the metal mask is a ruler convinced that only he can keep the world safe.",
+  ),
+  character(
+    "Captain America",
+    "Anthony Mackie",
+    0,
+    "Aerial combat, shield mastery",
+    "Sam Wilson served as a rescue specialist before flying alongside Steve Rogers as Falcon. He now carries the shield as Captain America.",
+  ),
+  character(
+    "Black Panther",
+    "Letitia Wright",
+    4,
+    "Enhanced senses, vibranium engineering",
+    "Shuri designed weapons and defenses for Wakanda before taking up the mantle of the Black Panther after her brother’s death.",
+  ),
+  character(
+    "Mystique",
+    "Rebecca Romijn",
+    2,
+    "Shapeshifting, infiltration",
+    "Raven Darkhölme can mimic the appearance and voice of another person. Her work alongside Magneto has often put her at odds with Xavier’s students.",
+  ),
+  character(
+    "Thor",
+    "Chris Hemsworth",
+    0,
+    "Lightning, strength, flight",
+    "The Asgardian god of thunder is a founding Avenger. His battles have taken him from the realms of Asgard to Earth and across the cosmos.",
+  ),
+  character(
+    "The Thing",
+    "Ebon Moss-Bachrach",
+    1,
+    "Super strength, rock-like armor",
+    "Pilot Ben Grimm returned from a space mission with a body of stone. He fights alongside his closest friends as a member of the Fantastic Four.",
+  ),
+  character(
+    "Winter Soldier",
+    "Sebastian Stan",
+    3,
+    "Enhanced strength, cybernetic arm",
+    "Bucky Barnes was a soldier and Steve Rogers’ closest friend before HYDRA turned him into an assassin. Wakanda helped him break that conditioning.",
+  ),
+  character(
+    "Namor",
+    "Tenoch Huerta Mejía",
+    5,
+    "Underwater breathing, flight, strength",
+    "The ruler of Talokan guards an underwater civilization. His people’s reliance on vibranium brought him into conflict with Wakanda.",
+  ),
+  character(
+    "Cyclops",
+    "James Marsden",
+    2,
+    "Optic blasts, tactical leadership",
+    "Scott Summers uses a specialized visor to control the energy released through his eyes. He leads the X-Men in the field.",
+  ),
+  character(
+    "Ant-Man",
+    "Paul Rudd",
+    0,
+    "Size manipulation, ant communication",
+    "Scott Lang learned to use Hank Pym’s shrinking suit on a heist. He later helped the Avengers navigate the Quantum Realm.",
+  ),
+  character(
+    "Shang-Chi",
+    "Simu Liu",
+    0,
+    "Martial arts, Ten Rings",
+    "Trained by his father Wenwu, Shang-Chi eventually confronted him in Ta Lo and inherited the Ten Rings.",
+  ),
+  character(
+    "Gambit",
+    "Channing Tatum",
+    2,
+    "Kinetic charging, staff combat",
+    "Remy LeBeau channels kinetic energy into objects. Playing cards are his signature weapon because he can charge and throw them quickly.",
+  ),
+  character(
+    "Invisible Woman",
+    "Vanessa Kirby",
+    1,
+    "Invisibility, force fields",
+    "Sue Storm gained her powers on the cosmic voyage that transformed the Fantastic Four. She can shield others with barriers of invisible energy.",
+  ),
+  character(
+    "Mister Fantastic",
+    "Pedro Pascal",
+    1,
+    "Elasticity, scientific expertise",
+    "Reed Richards leads the Fantastic Four. Cosmic radiation changed his body, allowing him to stretch and reshape his limbs.",
+  ),
+  character(
+    "Yelena Belova",
+    "Florence Pugh",
+    3,
+    "Espionage, close combat",
+    "Raised in the Red Room, Yelena joined her sister Natasha Romanoff to free the other Widows from its control.",
+  ),
+  character(
+    "Steve Rogers",
+    "Chris Evans",
+    0,
+    "Enhanced strength, tactical leadership",
+    "A volunteer for the super soldier program, Steve carried the Captain America shield through World War II and later led the Avengers.",
+  ),
+  character(
+    "Cassie Lang",
+    "Kathryn Newton",
+    0,
+    "Size manipulation, quantum technology",
+    "Scott Lang’s daughter designed a device to send signals into the Quantum Realm. Her own suit lets her change size.",
+  ),
+  character(
+    "Human Torch",
+    "Joseph Quinn",
+    1,
+    "Fire projection, flight",
+    "Johnny Storm is Sue’s younger brother. His transformation lets him ignite his entire body and fly at high speed.",
+  ),
+  character(
+    "Red Guardian",
+    "David Harbour",
+    3,
+    "Super strength, shield combat",
+    "Alexei Shostakov was a Soviet super soldier. An undercover mission in Ohio made him a father figure to Yelena and Natasha.",
+  ),
+  character(
+    "M’Baku",
+    "Winston Duke",
+    4,
+    "Staff combat, leadership",
+    "The leader of the Jabari tribe once challenged T’Challa for the throne. He later brought his warriors to Wakanda’s defense.",
+  ),
+];
+export type Person = (typeof people)[number];

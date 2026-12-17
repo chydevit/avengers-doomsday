@@ -1,0 +1,375 @@
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.section-head h2 {
+  margin: 0;
+}
+.chip {
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 1px solid #90d4a461;
+  border-radius: 30px;
+  background: #14201bd9;
+  color: #e8f3e9;
+}
+.chip svg {
+  color: var(--mint);
+}
+.chip:hover,
+.chip[aria-pressed="true"] {
+  color: var(--mint);
+  border-color: var(--mint);
+  background: #20372a;
+}
+.card {
+  --ease: cubic-bezier(0.22, 0.68, 0.25, 1);
+  position: relative;
+  isolation: isolate;
+  display: block;
+  text-align: left;
+  container-type: inline-size;
+  border-radius: 14px;
+  background: #08130e;
+  border: 1px solid #c4ead329;
+  color: #f1f2eb;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+  transition:
+    box-shadow 0.35s,
+    border-color 0.35s,
+    transform 0.45s var(--ease);
+}
+.card .pic,
+.pic img,
+.card:before,
+.card:after {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.pic {
+  z-index: -3;
+  transform-origin: 50% 25%;
+  transition: transform 0.75s var(--ease);
+}
+.headshot {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 50% 20%,
+    #526758 0%,
+    #0f241b 65%,
+    #06130c
+  );
+  opacity: 0;
+  transition: opacity 0.38s ease;
+  filter: saturate(0.65);
+}
+.card:before,
+.card:after {
+  content: "";
+  pointer-events: none;
+}
+@media (hover: hover) and (min-width: 768px) {
+  .headshot .face {
+    width: var(--face-width);
+    height: auto;
+    margin-inline: auto;
+    mask-image: linear-gradient(
+      90deg,
+      transparent,
+      black 19%,
+      black 81%,
+      transparent
+    );
+  }
+}
+.card:before {
+  z-index: -2;
+  background: linear-gradient(
+    0deg,
+    #020705f7 0%,
+    #030b08b0 18%,
+    transparent 58%
+  );
+}
+.card:after {
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.35s;
+  background:
+    linear-gradient(
+      0deg,
+      #06130cf7,
+      #06110bf0 40%,
+      #081b1122 58%,
+      transparent 72%
+    ),
+    radial-gradient(ellipse at 50% 20%, transparent 23%, #092f2094 86%);
+}
+.caption {
+  position: absolute;
+  inset: auto 6.5% 5.5%;
+  display: flex;
+  flex-direction: column;
+}
+.team {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: clamp(10px, 3.4cqw, 16px);
+  font-weight: 800;
+  line-height: 1.4;
+  color: #afe5be;
+}
+.team:before {
+  content: "";
+  width: 17px;
+  height: 1px;
+  background: currentColor;
+}
+.character-name {
+  margin-top: 6px;
+  font:
+    600 clamp(24px, 10.3cqw, 65px)/1 "Barlow Condensed",
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+.peek {
+  position: absolute;
+  right: 6%;
+  top: 5%;
+  display: grid;
+  place-items: center;
+  width: clamp(32px, 12cqw, 46px);
+  aspect-ratio: 1;
+  background: #050d09aa;
+  border-radius: 50%;
+  border: 1px solid #ffffff42;
+  transition: 0.3s;
+}
+.reveal {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.44s var(--ease);
+  font-size: clamp(12px, 4.3cqw, 24px);
+}
+.reveal > span {
+  min-height: 0;
+  overflow: hidden;
+}
+.reveal strong,
+.abilities,
+.profile-action {
+  display: block;
+  opacity: 0;
+  translate: 0 9px;
+  transition:
+    opacity 0.24s,
+    translate 0.35s var(--ease);
+}
+.reveal strong {
+  margin-top: 1.5cqw;
+  font-size: 1.13em;
+}
+.abilities {
+  color: #d5e4da;
+  line-height: 1.42;
+  margin: 2cqw 0 3.5cqw;
+}
+.profile-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 2cqw;
+  background: var(--mint);
+  color: #06160d;
+  padding: 2.5cqw 4.8cqw;
+  font-weight: 800;
+  border-radius: 40px;
+}
+.card:is(:hover, :focus-visible) {
+  z-index: 1;
+  color: white;
+  border-color: #9bffbf;
+  box-shadow:
+    0 0 0 1px #90d4a4,
+    0 0 24px #60fc9140,
+    0 18px 32px #0007;
+}
+.card:focus-visible {
+  outline-offset: 5px;
+}
+.card:active {
+  transform: scale(0.99);
+}
+:is(.actors .card, .card:is(:hover, :focus-visible)) .headshot {
+  opacity: 1;
+}
+:is(.actors .card, .card:is(:hover, :focus-visible)):after {
+  opacity: 1;
+}
+:is(.actors .card, .card:is(:hover, :focus-visible)) .peek {
+  opacity: 0;
+}
+:is(.actors .card, .card:is(:hover, :focus-visible)) .reveal {
+  grid-template-rows: 1fr;
+}
+:is(.actors .card, .card:is(:hover, :focus-visible))
+  :is(.reveal strong, .abilities, .profile-action) {
+  opacity: 1;
+  translate: 0;
+  transition-delay: 0.08s;
+}
+:is(.actors .card, .card:is(:hover, :focus-visible)) .abilities {
+  transition-delay: 0.13s;
+}
+:is(.actors .card, .card:is(:hover, :focus-visible)) .profile-action {
+  transition-delay: 0.18s;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:is(:hover, :focus-visible) {
+    transform: translateY(-5px);
+  }
+  .card:is(:hover, :focus-visible) .pic {
+    transform: scale(1.055);
+  }
+}
+.profile-photo {
+  position: relative;
+  overflow: hidden;
+}
+.profile-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 15%;
+  opacity: 1;
+  filter: none;
+}
+.profile-photo .chip {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  translate: -50%;
+  white-space: nowrap;
+  background: #07130ee8;
+}
+.credits {
+  font-size: 12px;
+  color: #b6c4bb;
+  line-height: 1.7;
+  border-top: 1px solid #ffffff21;
+  margin-top: 18px;
+  padding-top: 14px;
+}
+@media (hover: none), (max-width: 767px) {
+  .card {
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: auto;
+    height: 100%;
+    color: white;
+  }
+  .card .pic {
+    position: relative;
+    display: block;
+    aspect-ratio: 1/1;
+    height: auto;
+    overflow: hidden;
+  }
+  .card:before,
+  .card:after,
+  .peek {
+    display: none;
+  }
+  .card .caption {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    flex: 1;
+    padding: 7%;
+    background: #101b16;
+  }
+  .reveal {
+    grid-template-rows: 1fr;
+    flex: 1;
+  }
+  .reveal > span {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+  }
+  .reveal strong,
+  .abilities,
+  .profile-action {
+    opacity: 1;
+    translate: 0;
+  }
+  .profile-action {
+    background: none;
+    color: var(--mint);
+    padding: 5px 0 0;
+    margin-top: auto;
+  }
+  .team {
+    font-size: clamp(9px, 4.3cqw, 12px);
+    gap: 5px;
+    letter-spacing: 0.09em;
+  }
+  .team:before {
+    width: 8px;
+  }
+  .character-name {
+    font-size: clamp(20px, 11cqw, 34px);
+  }
+  .reveal strong {
+    font-size: 1em;
+  }
+  .abilities {
+    margin: 7px 0;
+  }
+  .card:is(:hover, :focus-visible) .pic {
+    transform: none;
+  }
+}
+@media (hover: none) {
+  .roster:not(.actors) .card:hover:not(:focus-visible) .headshot {
+    opacity: 0;
+  }
+}
+@media (max-width: 760px), (max-aspect-ratio: 4/5) {
+  .profile-photo {
+    height: clamp(300px, 62vh, 109vw);
+  }
+}
+@media (max-width: 600px) {
+  .section-head {
+    gap: 6px;
+  }
+  .section-head h2 {
+    font-size: clamp(30px, 9.4vw, 44px);
+  }
+  .section-head .chip {
+    font-size: 12px;
+    padding: 8px 11px;
+    gap: 6px;
+  }
+}
